@@ -52,8 +52,7 @@ HALT:   SJMP HALT
 
         END
 
-OUTPUT
-
+OUTPUT:
 
 
 RESULT:
